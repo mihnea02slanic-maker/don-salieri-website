@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <title>La Puentes Mafia | Command Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-symbol">
+                <div class="ring"></div>
+                <div class="ring"></div>
+                <div class="ring"></div>
+            </div>
+            <p class="loading-text">Initializing Command Center...</p>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <div class="brand-symbol">
+                    <i class="fas fa-crown"></i>
+                </div>
+                <span class="brand-text">LA PUENTES MAFIA</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#dashboard" class="nav-link active">Dashboard</a>
+                <a href="#operations" class="nav-link">Operations</a>
+                <a href="#evidence" class="nav-link">Evidence</a>
+            </div>
+            <div class="nav-status">
+                <div class="status-indicator online"></div>
+                <span class="status-text">Command Active</span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero" id="dashboard">
+            <div class="hero-background">
+                <div class="noise-overlay"></div>
+                <div class="gradient-overlay"></div>
+            </div>
+            
+            <div class="hero-content">
+                <div class="identity-section">
+                    <div class="identity-badge">
+                        <div class="badge-frame">
+                            <div class="badge-symbol">
+                                <i class="fas fa-chess-king"></i>
+                            </div>
+                        </div>
+                        <div class="badge-info">
+                            <h1 class="identity-title">DON SALIERI</h1>
+                            <p class="identity-subtitle">La Puentes Mafia</p>
+                        </div>
+                    </div>
+                    
+                </div>
+
+                <div class="command-overview">
+                    <div class="overview-stats">
+                        <div class="stat-item">
+                            <div class="stat-icon">
+                                <i class="fas fa-signal"></i>
+                            </div>
+                            <div class="stat-info">
+                                <span class="stat-value">166</span>
+                                <span class="stat-label">LEVEL</span>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-icon">
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="stat-info">
+                                <span class="stat-value">3.6M / 3.6M</span>
+                                <span class="stat-label">EXP</span>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="stat-info">
+                                <span class="stat-value">34358</span>
+                                <span class="stat-label">HOURS PLAYED</span>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-icon">
+                                <i class="fas fa-wallet"></i>
+                            </div>
+                            <div class="stat-info">
+                                <span class="stat-value">$0.0M</span>
+                                <span class="stat-label">BANK BALANCE</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="operations-panel" id="operations">
+            <div class="panel-header">
+                <h2 class="panel-title">BACM Tractors Operations</h2>
+                <div class="panel-controls">
+                    <button class="control-btn active">All</button>
+                    <button class="control-btn">Active</button>
+                    <button class="control-btn">Completed</button>
+                </div>
+            </div>
+
+            <div class="tractors-gallery">
+                <div class="gallery-header">
+                    <h3>Tractor Fleet Gallery</h3>
+                    <p>Click images to enlarge</p>
+                </div>
+                <div class="tractors-grid">
+                    <div class="tractor-item">
+                        <div class="tractor-image">
+                            <img src="Screenshot_8.png" alt="BACM Tractor 1" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'image-placeholder\'><i class=\'fas fa-tractor\'></i><span>Tractor 1</span></div>'">
+                        </div>
+                        <div class="tractor-info">
+                            <span class="tractor-name">BACM Unit Alpha</span>
+                            <span class="tractor-status">Active</span>
+                        </div>
+                    </div>
+                    <div class="tractor-item">
+                        <div class="tractor-image">
+                            <img src="Screenshot_9.png" alt="BACM Tractor 2" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'image-placeholder\'><i class=\'fas fa-tractor\'></i><span>Tractor 2</span></div>'">
+                        </div>
+                        <div class="tractor-info">
+                            <span class="tractor-name">BACM Unit Beta</span>
+                            <span class="tractor-status">Maintenance</span>
+                        </div>
+                    </div>
+                    <div class="tractor-item">
+                        <div class="tractor-image">
+                            <img src="tractor3.jpg" alt="BACM Tractor 3" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'image-placeholder\'><i class=\'fas fa-tractor\'></i><span>Tractor 3</span></div>'">
+                        </div>
+                        <div class="tractor-info">
+                            <span class="tractor-name">BACM Unit Gamma</span>
+                            <span class="tractor-status">Active</span>
+                        </div>
+                    </div>
+                    <div class="tractor-item">
+                        <div class="tractor-image">
+                            <img src="tractor4.jpg" alt="BACM Tractor 4" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'image-placeholder\'><i class=\'fas fa-tractor\'></i><span>Tractor 4</span></div>'">
+                        </div>
+                        <div class="tractor-info">
+                            <span class="tractor-name">BACM Unit Delta</span>
+                            <span class="tractor-status">Standby</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="evidence-panel" id="evidence">
+            <div class="panel-header">
+                <h2 class="panel-title">Evidence</h2>
+                <div class="last-update">
+                    <i class="fas fa-clock"></i>
+                    <span>Last updated: 5 minutes ago</span>
+                </div>
+            </div>
+
+            <div class="evidence-gallery">
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <img src="Screenshot_3.png" alt="Evidence 1" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'image-placeholder\'><i class=\'fas fa-image\'></i><span>Image 1</span></div>'">
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <img src="evidence2.jpg" alt="Evidence 2" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'image-placeholder\'><i class=\'fas fa-image\'></i><span>Image 2</span></div>'">
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <img src="evidence3.jpg" alt="Evidence 3" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'image-placeholder\'><i class=\'fas fa-image\'></i><span>Image 3</span></div>'">
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <img src="evidence4.jpg" alt="Evidence 4" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'image-placeholder\'><i class=\'fas fa-image\'></i><span>Image 4</span></div>'">
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <img src="evidence5.jpg" alt="Evidence 5" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'image-placeholder\'><i class=\'fas fa-image\'></i><span>Image 5</span></div>'">
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-image">
+                        <img src="evidence6.jpg" alt="Evidence 6" onerror="this.style.display='none'; this.parentElement.innerHTML='<div class=\'image-placeholder\'><i class=\'fas fa-image\'></i><span>Image 6</span></div>'">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="image-modal" id="imageModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <img id="modalImage" src="" alt="Enlarged Evidence">
+        </div>
+    </div>
+
+    <footer class="dashboard-footer">
+        <div class="footer-content">
+            <div class="system-status">
+                <div class="status-item">
+                    <div class="status-indicator online"></div>
+                    <span>All Systems Operational</span>
+                </div>
+                <div class="status-item">
+                    <i class="fas fa-lock"></i>
+                    <span>Secure Connection</span>
+                </div>
+            </div>
+            <div class="timestamp">
+                <span id="current-time">--:--:--</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
